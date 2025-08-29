@@ -1,0 +1,23 @@
+ 1051  git restore testing.py
+ 1052  git commit -m "added testing files"
+ 1053  git status
+ 1054  git add testing1.py
+ 1055  git status
+ 1056  git commit -m "added testing files"
+ 1057  git status
+ 1058  rm testing1.py
+ 1059  git status
+ 1060  ls
+ 1061  git restore testing1.py
+ 1062  python testing1.py
+ 1063  python testing1.py
+ 1064  python -u "/Users/utkarsh/Desktop/github-start/testing.py"
+ 1065  python testing1.py
+ 1066  clear
+
+
+ git status
+ git add testing1.py
+ git add . (to add all the files in the folder to staged)
+ git commit -m "added testing files"
+ git restore testing1.py
